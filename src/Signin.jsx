@@ -1,0 +1,59 @@
+import Navbar from "./Navbar"
+import { Link } from "react-router-dom"
+import { Lock } from 'lucide-react';
+import { Eye } from 'lucide-react';
+import { LockOpen } from 'lucide-react';
+
+
+const Signin = () => {
+              return (
+                            <div className="flex items-center justify-center flex-col min-h-screen w-full gap-30 bg-blue-50">
+                                          <Navbar />
+
+                                          <form className="flex flex-col border-1 border-gray-200 sm:w-[50%] md:w-[50%] lg:w-1/4 p-2 py-5 items-center gap-5 rounded-3xl shadow-2xl bg-white">
+                                                        <div className="w-[90%] flex flex-col gap-5">
+                                                                      <h1 className="text-2xl text-black font-bold text-center">Sign In</h1>
+
+                                                                      <p className="text-l text-gray-400 text-center font-semibold">Access your account</p>
+                                                                      <p className="text-md text-gray-700 font-semibold">Email Address</p>
+                                                                      <input className="border-1 border-gray-300 w-full px-2 py-2 rounded-full focus:outline-none focus:border-blue-500" type="text" placeholder="✉sample@gmail.com" />
+
+
+                                                                      <div className="w-[90%]  flex flex-col gap-5">
+                                                                                    <p className="text-md text-gray-700 font-semibold">Password</p>
+                                                                                    <div className="relative">
+                                                                                                  <input className="border-1  border-gray-300 w-full px-2 py-2 rounded-full focus:outline-none focus:border-blue-500" type="password" placeholder="🔒sample123" />
+                                                                                                  <span onClick className="absolute right-5 bottom-2"> <Lock className="w-4 h-4"/></span>
+
+
+
+                                                                                    </div>
+                                                                                    <div className="flex gap-6 w-[90%] py-2  items-center px-4">
+                                                                                                  <label className="flex items-center gap-2">
+                                                                                                                <input type="checkbox" className="h-5 w-5" />
+                                                                                                                <span>Rememberme</span>
+                                                                                                  </label>
+                                                                                                  <span className="ml-auto text-blue-500 flex gap-2  hover:underline cursor-pointer">
+                                                                                                                ForgotPassword?
+                                                                                                  </span>
+                                                                                    </div>
+
+                                                                                    <Link to="/home" className="w-[90%] items-center justify-center bg-blue-500 rounded-full py-4 cursor-pointer">
+                                                                                                  ⬅Sign In
+                                                                                    </Link>
+                                                                                    <div className="border-gray-100 border-1 w-[90%] mt-4"></div>
+                                                                                    <p className="font-semibold text-gray-400">Didn't have an Account?
+                                                                                                  <Link to="/signup" className="text-blue-500 hover:underline cursor-pointer">
+                                                                                                                Create One here
+                                                                                                  </Link>
+                                                                                    </p>
+
+
+
+                                                                      </div>
+                                                        </div>
+                                          </form>
+                            </div >
+              )
+}
+export default Signin
