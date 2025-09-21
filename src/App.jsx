@@ -1,6 +1,6 @@
 import React from 'react'
  import Navbar from './Navbar'
- import Signin from './signin'
+ import Signin from './Signin'
  import Signup from './Signup'
 import { Routes,Route } from 'react-router-dom'
 import Home from './Home'
