@@ -1,5 +1,5 @@
 import React from 'react'
-import { articles } from "./data";
+import { articles } from "./Data";
 import Card from './Components/Card';
 import Navbar from './Navbar';
 import { Bookmark } from 'lucide-react';
